@@ -86,7 +86,7 @@ flowchart LR
 
 <!-- Edit this section to match exactly what you want to claim. Drafted from the resume. -->
 
-- Designed and built the **cloud AI backend** on Cloud Run: gRPC ingest, LangGraph workflows orchestrating Gemini for per-incident analysis and scheduled fleet-health monitoring, and FCM alerting.
+- Contributed to designing and building the **cloud AI backend** on Cloud Run: LangGraph workflows orchestrating Gemini for per-incident analysis and scheduled fleet-health monitoring, and FCM alerting.
 - Built the **RAG layer** on Vertex AI RAG Engine so classification and severity are grounded in each device model's rated specifications.
 - Designed the **PostgreSQL schemas** and built the **FastAPI REST** layer for incident, sensor and LLM-inference data.
 - Contributed to refining the **on-device anomaly detection model** (GRU encoder with a 1-D convolutional forecast decoder) over the project's duration.
