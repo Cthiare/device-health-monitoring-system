@@ -1,10 +1,10 @@
 # AI-Powered Device Health Monitoring System
 
-An end-to-end system that detects drops, throws and crushing impacts on rugged handheld Android computers, scores each event with a small on-device neural network, and escalates it to a cloud pipeline where an LLM classifies the incident and rates its severity against the device model's rated specifications.
+An end-to-end system that detects Abusive misuse such as drops, throws and crushing impacts on rugged handheld Android computers, scores each event with a small on-device neural network, and escalates it to a cloud pipeline where an LLM explains the incident and rates its severity against the device model's rated specifications.
 
 Built as a four-person **university senior design project** (UNC Charlotte, Computer Engineering, Spring to Fall 2026) with an industry sponsor.
 
-> **About this repository.** This is a write-up of how the system was designed and built. It deliberately contains **no source code, trained models, datasets, credentials, endpoints, or sponsor documents**. Those live in a private repository. Everything here is written from the author's own understanding of the design, at the level of architecture, algorithms and engineering decisions. Views are the author's own.
+> **About this repository.** This is a write-up of how the system was designed and built. It deliberately contains **no source code, trained models, datasets, credentials, endpoints, or sponsor documents**. Those live in a private repository. Everything here is written from my own understanding of the design, at the level of architecture, algorithms and engineering decisions.
 
 ---
 
